@@ -34,6 +34,7 @@ The beginning of the game features a two-minute tutorial of the gane,
 where the player learns the key commands and such.
 
 # Screenshots
+![Image 1](https://github.com/artsysavvy/235/blob/master/img1.png)
 
 # About the Dev
 I'm Savvy, a Game Design and Development major at RIT.
