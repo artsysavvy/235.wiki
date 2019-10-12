@@ -33,6 +33,8 @@ and the right mouse button will be used to interact with objects
 The beginning of the game features a two-minute tutorial of the gane,
 where the player learns the key commands and such.
 
+# Screenshots
+
 # About the Dev
 I'm Savvy, a Game Design and Development major at RIT.
 I'm hoping to design something great someday.
