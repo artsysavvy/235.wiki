@@ -35,6 +35,7 @@ where the player learns the key commands and such.
 
 # Screenshots
 ![Image 1](https://github.com/artsysavvy/235/blob/master/img1.png)
+![Image 2](https://github.com/artsysavvy/235/blob/master/img2.png)
 
 # About the Dev
 I'm Savvy, a Game Design and Development major at RIT.
